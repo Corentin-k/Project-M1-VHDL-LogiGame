@@ -1,6 +1,5 @@
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
--- use ieee.numeric_std.all; -- tu peux garder cette ligne si tu fais des opérations arithmétiques, sinon tu peux la retirer
 
 entity top_level is
     Port (
@@ -79,7 +78,7 @@ architecture top_level_arch of top_level is
         port (
             clk      : in  std_logic;
             reset    : in  std_logic;
-            instruction : in  std_logic_vector(6 downto 0); -- CORRIGÉ : plus de unsigned
+            instruction : in  std_logic_vector(6 downto 0);
             donnee     : out std_logic_vector(9 downto 0)
         );
     end component;
