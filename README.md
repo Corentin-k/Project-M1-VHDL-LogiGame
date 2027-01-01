@@ -6,7 +6,13 @@
 
 Projet réalisé dans le cadre du cours de VHDL 2 à l'**EFREI Paris** en 2025.
 
-Remarque : l'ensemble de notre projet est disponible sur Github : [VHDL-LogiGame](https://github.com/Corentin-k/VHDL-LogiGame)
+![VHDL](https://img.shields.io/badge/VHDL-783CBD?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-880000?style=for-the-badge)
+![Arty A7](https://img.shields.io/badge/Arty%20A7-880000?style=for-the-badge)
+
+Mini-contrôleur et jeu de logique en **VHDL** sur carte **Xilinx Arty A7** : ALU modulaire, buffers, interconnexion, mémoire d'instructions et top level piloté par FSM, chaque entité du cœur validée par son testbench sous **GHDL / GTKWave** puis synthétisée avec **Vivado**.
+
+Remarque : l'ensemble de notre projet est disponible sur Github : [Project-M1-VHDL-LogiGame](https://github.com/Corentin-k/Project-M1-VHDL-LogiGame)
 
 ---
 
@@ -85,8 +91,8 @@ Dans la partie [Démarrage rapide](#🚀-démarrage-rapide), nous avons créé d
 1. **Clone le dépôt** :
 
    ```bash
-   git clone https://github.com/Corentin-k/VHDL-LogiGame.git
-   cd VHDL-LogiGame
+   git clone https://github.com/Corentin-k/Project-M1-VHDL-LogiGame.git
+   cd Project-M1-VHDL-LogiGame
    ```
 
 2. **Simuler un module avec le script fourni** :
